@@ -62,7 +62,7 @@ const newTodo = {
                         </div>
                         <button onClick={() => handleDelete(t.id)}>delete</button>
                     </div>
-                ) )}
+                ))}
             </div>
 
         </div>

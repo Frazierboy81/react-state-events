@@ -19,10 +19,9 @@ function Counter() {
         <button onClick={() => setCount (0)}>Reset</button>
         <button onClick={addFive}>Add 5</button>
         <button onClick={() => setCount(prevCount => prevCount + 10)}>Add 10</button>
-        
     </div>
 </div>
     )
-}
-
+}      
+  
 export default Counter;
