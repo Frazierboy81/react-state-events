@@ -40,3 +40,28 @@
 .read-the-docs {
   color: #888;
 }
+
+.increment {
+  background-color: rgb(53, 175, 5);
+  margin-right: 4px;
+}
+
+.decrement {
+  background-color: rgb(175, 11, 5);
+  margin-right: 4px;
+
+}
+
+.reset {
+  background-color: rgb(5, 79, 175);
+  margin-right: 4px;
+}
+
+.addFive {
+  background-color: rgb(53, 175, 5);
+  margin-right: 4px;
+}
+
+.addTen {
+  background-color: rgb(53, 175, 5);
+}
